@@ -1,0 +1,14 @@
+# Ignorer les datasets téléchargés et les caches de données
+/data/
+
+# Ignorer les checkpoints de modèle
+/checkpoints/
+
+# Ignorer les fichiers Python compilés
+__pycache__/
+*.py[cod]
+
+# Ignorer les fichiers temporaires de l'éditeur
+*.swp
+*.tmp
+*.log
